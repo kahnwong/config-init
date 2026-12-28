@@ -15,7 +15,7 @@ repos:
       - id: fix-byte-order-marker
       - id: mixed-line-ending
   - repo: https://github.com/kahnwong/pre-commit
-    rev: "42b2138"
+    rev: "1730baa"
     hooks:
       # -- go -- #
       - id: go-build
@@ -43,6 +43,10 @@ repos:
       - id: tofu-validate
       - id: terraform-docs
       - id: checkov
+      # -- android -- #
+      - id: ktlint
+      - id: dart-format
+      - id: flutter-analyze
       # -- ops -- #
       - id: yamlfmt
       - id: kingfisher

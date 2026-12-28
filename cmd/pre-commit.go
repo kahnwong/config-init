@@ -13,7 +13,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-var preCommitLatestRevision = "42b2138"
+var preCommitLatestRevision = "1730baa"
 
 var preCommitOptions = []string{
 	"markdownlint",
