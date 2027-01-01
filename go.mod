@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/kahnwong/cli-base v0.0.0-20261023075439-f54f361d0e99
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 	github.com/samber/slog-zerolog/v2 v2.9.2
 	github.com/spf13/cobra v1.10.2
 )
